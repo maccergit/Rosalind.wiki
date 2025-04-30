@@ -10,4 +10,5 @@ This wiki is meant to also address some of the annoying things about solving the
 
 This is a "work in progress", and I expect it will be under development for quite some time.  Also, this repo only gets sporadic updates - it is a hobby of mine, and only one out of several hobbies.
 ### Project Pages
-* [Prob 0001 ‐ Multiples of 3 and 5](https://github.com/maccergit/Euler/wiki/Prob-0001-%E2%80%90-Multiples-of-3-and-5)
+#### Python Village
+* [INI2](https://github.com/maccergit/Rosalind/wiki/INI2)
