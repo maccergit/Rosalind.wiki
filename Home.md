@@ -12,3 +12,7 @@ This is a "work in progress", and I expect it will be under development for quit
 ### Project Pages
 #### Python Village
 * [INI2](https://github.com/maccergit/Rosalind/wiki/INI2)
+* [INI3](https://github.com/maccergit/Rosalind/wiki/INI3)
+* [INI4](https://github.com/maccergit/Rosalind/wiki/INI4)
+* [INI5](https://github.com/maccergit/Rosalind/wiki/INI5)
+* [INI6](https://github.com/maccergit/Rosalind/wiki/INI6)
