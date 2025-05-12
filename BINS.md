@@ -14,6 +14,4 @@ Some gotchas : The values need to be converted to integers and not left as strin
 
 Python provides a "bisect" library that contains the binary search logic, so we avoid "off by 1" issues and other common code mistakes.  The included "bisect_left" function will return an index that can be used to insert a value, while leaving the current sorted order of the data unchanged.  In other words, it provides the first index of a matching value, or an index before the next largest value if the value being searched for is not found.  However, this means we will need to the check the value that corresponds to the returned index to know if the value was found or not.  Also, if the value is larger than all the other values, it would be added to the end of the list - but that means the resulting index is actually not a valid index in the list - need to check for that.
 
-TODO - binary search using Python libraries
-
 TODO - hash-table search - does not require input to already be sorted
