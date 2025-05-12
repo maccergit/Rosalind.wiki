@@ -16,3 +16,6 @@ This is a "work in progress", and I expect it will be under development for quit
 * [INI4](https://github.com/maccergit/Rosalind/wiki/INI4)
 * [INI5](https://github.com/maccergit/Rosalind/wiki/INI5)
 * [INI6](https://github.com/maccergit/Rosalind/wiki/INI6)
+#### Algorithmic Heights
+* [FIBO]
+* [BINS]
