@@ -14,4 +14,16 @@ Some gotchas : The values need to be converted to integers and not left as strin
 
 Python provides a "bisect" library that contains the binary search logic, so we avoid "off by 1" issues and other common code mistakes.  The included "bisect_left" function will return an index that can be used to insert a value, while leaving the current sorted order of the data unchanged.  In other words, it provides the first index of a matching value, or an index before the next largest value if the value being searched for is not found.  However, this means we will need to the check the value that corresponds to the returned index to know if the value was found or not.  Also, if the value is larger than all the other values, it would be added to the end of the list - but that means the resulting index is actually not a valid index in the list - need to check for that.
 
-TODO - hash-table search - does not require input to already be sorted
+### 05
+
+Another way of looking for items is to use a Python "dictionary" - which is essentially a "hash-table".  Hash-tables are well researched data structures allowing for very fast lookups - look up "hash-table" on the internet for more details.  Since we still want the indices in the original list of values, and we only want the first index when there are duplicate values, we need to jump through some hoops - although we can also simplify a bit, since we are no longer dealing with Python indices.  By counting from "1", we keep the Rosalind 1-based indexing - and we simply add the values are keys into the hash, and the indices as the associated value - but only if the key is not already there (which would be a duplicate - and we only need to first index).  Then, we just do lookups on each the provided values to find the corresponding index - or "-1" if the lookup fails.
+
+Note that we could even process a list that was not in sorted order.  However, we would then need to be more specific about what to do about duplicate entries - we could match the results of a linear search, returning the index of the first matching item we found in the list.
+
+### 06
+
+Throwing an exception as an expected code path is considered poor style - exceptions should be reserved for unusual code cases where we can then do special handling to allow the program to keep running.  However, there are other ways to get values from a dictionary that don't throw exceptions if the value is not present in the dictionary.
+
+### 07
+
+An interesting approach to handling an item that is not found is to use a default value of "-1" for the resulting index - and Python provides a special type of dictionary where such a default can be specified - the "defaultdict" class in the "collections" library.
