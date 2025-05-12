@@ -19,3 +19,4 @@ This is a "work in progress", and I expect it will be under development for quit
 #### Algorithmic Heights
 * [FIBO](https://github.com/maccergit/Rosalind/wiki/FIBO)
 * [BINS](https://github.com/maccergit/Rosalind/wiki/BINS)
+* [INS](https://github.com/maccergit/Rosalind/wiki/INS)
