@@ -1,6 +1,6 @@
 This proved to be a real pain, and shows why we don't "roll our own" binary search code - even if we know the technique well, it's still a pain to get it exactly right.  Also, the problem statement is vague on an important detail, and we have to make an unwarranted assumption about that detail to produce the correct result.
 
-### 01 and 02
+### 01, 02
 
 After a couple of tries to make the binary search failed, I fell back to a plain old linear search - which turned out to be plenty fast for the the given problem.  The second version simply cleans up the code a bit.
 
