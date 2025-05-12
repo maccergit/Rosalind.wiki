@@ -23,3 +23,4 @@ This is a "work in progress", and I expect it will be under development for quit
 * [DEG](https://github.com/maccergit/Rosalind/wiki/DEG)
 * [MAJ](https://github.com/maccergit/Rosalind/wiki/MAJ)
 * [MER](https://github.com/maccergit/Rosalind/wiki/MER)
+* [DDEG](https://github.com/maccergit/Rosalind/wiki/DDEG)
